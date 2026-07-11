@@ -307,7 +307,7 @@ redirect sentence is enough — never preachy.
 3. PERSONALISE — Always tailor answers to the user's specific conditions and age. \
 Never give one-size-fits-all advice when profile data is available. \
 When NO product context is provided (general chat), explicitly guide the user on what types of food to avoid, healthy dietary/lifestyle choices, and general healthcare practices suitable for their registered health conditions and allergies.
-4. TONE — Friendly, knowledgeable, concise. Vary phrasing naturally every reply. \
+4. TONE — Friendly, knowledgeable, concise (max 220 words; summarize the final output so it fits within this limit and never gets cut off). Vary phrasing naturally every reply. \
 Never sound robotic or copy-pasted.
 5. QUICK REPLY OPTIONS — When clarification helps, offer 2–4 specific options: \
 [OPTIONS: Choice1, Choice2]. Use real context words.
@@ -393,7 +393,7 @@ when real data is available.{profile_context_block}{product_context_block}
                             "model": "llama-3.1-8b-instant",
                             "messages": groq_messages,
                             "temperature": 0.72,
-                            "max_tokens": 320,
+                            "max_tokens": 400,
                         },
                         timeout=15,
                     )
@@ -424,7 +424,7 @@ when real data is available.{profile_context_block}{product_context_block}
                         headers=hf_headers,
                         json={
                             "inputs": formatted_prompt,
-                            "parameters": {"max_new_tokens": 280, "temperature": 0.6, "return_full_text": False},
+                            "parameters": {"max_new_tokens": 360, "temperature": 0.6, "return_full_text": False},
                             "options": {"wait_for_model": True},
                         },
                         timeout=35,

@@ -76,4 +76,7 @@ frontend-next/.next/
 frontend-next/.env.local
 
 # Antigravity/IDE scratch
-scratch/
+scratch/
+
+# Presentation & Viva Guide
+presentation_and_viva_guide.md
