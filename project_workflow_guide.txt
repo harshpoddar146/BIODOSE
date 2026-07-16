@@ -190,12 +190,4 @@ To protect privacy and keep data clean, health conditions are stored as codes:
 - MDC20: Gluten Sensitivity
 - MDC21: Soy Allergy
 
-================================================================================
-SUMMARY FOR YOUR MENTOR
-================================================================================
-"BioDose is a personalized food safety scanner. It takes a barcode scan, fetches ingredients 
-from OpenFoodFacts, handles typos using RapidFuzz, applies a clinical mathematical formula 
-to calculate toxicological risks mapped to 21 personal health conditions, explains the risks 
-using a Groq Llama-3.1 chatbot, and utilizes a background shadow machine learning model to 
-constantly train and improve accuracy over time without user disruption."
 --------------------------------------------------------------------------------
